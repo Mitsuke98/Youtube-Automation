@@ -1,0 +1,8 @@
+fFlask==3.1.0
+obsws-python==1.7.0
+psutil==6.1.0
+pygetwindow==0.0.9
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+python-dotenv

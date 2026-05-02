@@ -1,0 +1,70 @@
+{
+  "obs": {
+    "host": "127.0.0.1",
+    "port": 4455,
+    "password": "YOUR_OBS_PASSWORD",
+    "exe_path": "C:/Program Files/obs-studio/bin/64bit/obs64.exe"
+  },
+  "youtube": {
+    "stream_key": "YOUR_YOUTUBE_STREAM_KEY",
+    "rtmp_server": "rtmp://a.rtmp.youtube.com/live2"
+  },
+  "scenes": {
+    "brawlhalla": "Brawlhalla Scene",
+    "minecraft": "Minecraft Scene",
+    "fortnite": "Fortnite Scene",
+    "valorant": "Valorant Scene",
+    "marvel rivals": "Marvel Rivals Scene",
+    "forza horizon 5": "Forza Horizon 5 Scene",
+    "just chatting": "Just Chatting Scene",
+    "pngtuber plus": "Pngtuber Plus Scene"
+  },
+  "games": {
+    "brawlhalla": {
+      "type": "steam",
+      "appid": "291550",
+      "process_name": "Brawlhalla.exe",
+      "window_title": "Brawlhalla",
+      "exe_name": "Brawlhalla.exe"
+    },
+    "minecraft": {
+      "type": "steam",
+      "appid": "1672970",
+      "process_name": "Minecraft.exe",
+      "window_title": "Minecraft",
+      "exe_name": "Minecraft.exe"
+    },
+    "fortnite": {
+      "type": "custom",
+      "exe_path": "C:/Program Files/Epic Games/Fortnite/FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe",
+      "process_name": "FortniteClient-Win64-Shipping.exe",
+      "window_title": "Fortnite",
+      "exe_name": "FortniteClient-Win64-Shipping.exe"
+    }
+  },
+  "pngtuber": {
+    "enabled": true,
+    "exe_path": "C:/Program Files/PNGTuber Plus/PNGTuberPlus.exe",
+    "window_title": "PNGTuber Plus",
+    "position": "bottom-left",
+    "scale": 0.3,
+    "positions": {
+      "bottom-left": {
+        "x": 20,
+        "y": 620
+      },
+      "bottom-right": {
+        "x": 980,
+        "y": 620
+      },
+      "top-left": {
+        "x": 20,
+        "y": 20
+      },
+      "top-right": {
+        "x": 980,
+        "y": 20
+      }
+    }
+  }
+}
